@@ -68,7 +68,7 @@ CSV filename format:
 
 ```bash
 # 1) Clone repository
-git clone <your-repo-url>
+git clone https://github.com/MichalTul/InPost_Monitor.git
 cd InPost_Monitor
 
 # 2) (Optional but recommended) create and activate virtual environment
@@ -201,7 +201,7 @@ Format nazwy pliku CSV:
 
 ```bash
 # 1) Sklonuj repozytorium
-git clone <twoj-url-repo>
+git clone https://github.com/MichalTul/InPost_Monitor.git
 cd InPost_Monitor
 
 # 2) (Opcjonalnie, zalecane) utwórz i aktywuj środowisko wirtualne
